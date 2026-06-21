@@ -1,0 +1,1 @@
+This is a dummy text file used for verifying the contact form's file upload functionality in our test suite.
